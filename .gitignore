@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Models
+data/
+*.zip
+*.npy
+# Allow model and tokenizers
+!*.h5
+!*.pkl
+
+# Visualization
+training_history.png
+
+# OS
+.DS_Store
+Thumbs.db
